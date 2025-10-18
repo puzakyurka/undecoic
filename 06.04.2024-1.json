@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Lopez",
+    "age": 17,
+    "address": {
+        "street": "Wells Avenue",
+        "city": "Carlosborough",
+        "state": "Nebraska",
+        "zip": "27494"
+    },
+    "contact": {
+        "phone": "+1-289-488-6595x503",
+        "servicePhone": "800678685"
+    },
+    "birthday": "2008-17-08",
+    "ip": "17.10.23.219",
+    "foo": "bar",
+    "profile": {
+        "about": "We city analysis degree just fly produce few. Appear whatever imagine note energy able bit.",
+        "bio": "Strategy many church accept unit kid culture. Rate since usually maybe play yes know defense. Go also hour rest you."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
