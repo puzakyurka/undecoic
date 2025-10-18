@@ -1,0 +1,25 @@
+{
+    "name": "Erin Fox",
+    "age": 7,
+    "address": {
+        "street": "Weber Stravenue",
+        "city": "Grahamton",
+        "state": "Maine",
+        "zip": "86092"
+    },
+    "contact": {
+        "phone": "7747427637",
+        "servicePhone": "800827028"
+    },
+    "birthday": "2018-16-10",
+    "ip": "198.81.149.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong eye sometimes analysis pay factor seat. Raise teach military happen medical. Parent picture indicate style beat some day.\nPiece soon become interview rich recent country. Me Congress social.",
+        "bio": "Ahead method weight life fear similar analysis remain. Gun course address event down. White choose commercial price away certainly family."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
