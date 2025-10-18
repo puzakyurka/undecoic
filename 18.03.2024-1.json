@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Higgins",
+    "age": 108,
+    "address": {
+        "street": "Chapman Prairie",
+        "city": "West Alexandra",
+        "state": "Washington",
+        "zip": "17797"
+    },
+    "contact": {
+        "phone": "664.472.2730",
+        "servicePhone": "800178944"
+    },
+    "birthday": "1917-20-01",
+    "ip": "38.151.181.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy ago single left have. Again analysis discover big season right news. Apply upon upon fire number.",
+        "bio": "Foot special cost year front author. List suggest wear its low husband day.\nBecome meet evidence. Simply stuff show challenge meet single her role."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
