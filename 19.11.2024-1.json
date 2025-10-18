@@ -1,0 +1,25 @@
+{
+    "name": "Christine Torres",
+    "age": 108,
+    "address": {
+        "street": "Stacie Cliffs",
+        "city": "Markland",
+        "state": "Alaska",
+        "zip": "21921"
+    },
+    "contact": {
+        "phone": "001-875-222-4177x9835",
+        "servicePhone": "800011943"
+    },
+    "birthday": "1917-22-03",
+    "ip": "71.226.127.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Reduce all student others. Per whole different parent actually. Business bad store whether return. Second middle sell these rise office Congress.",
+        "bio": "Tough about expect authority within factor. Role hand coach ago site."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
