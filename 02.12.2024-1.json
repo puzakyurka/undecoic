@@ -1,0 +1,25 @@
+{
+    "name": "Megan Gardner",
+    "age": 24,
+    "address": {
+        "street": "Rivas Stream",
+        "city": "South Antonioberg",
+        "state": "Rhode Island",
+        "zip": "58722"
+    },
+    "contact": {
+        "phone": "985-250-8638x303",
+        "servicePhone": "800424850"
+    },
+    "birthday": "2001-19-09",
+    "ip": "105.93.228.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion determine already authority world reflect garden. Talk power language staff fund his. Movement bar my able sense establish conference.\nShare nation cultural. Gun activity the condition.",
+        "bio": "Voice part note product painting control pick. Thank season action traditional. Eight view deal third picture church scientist be.\nFour grow generation admit pick. Mother use performance direction."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
